@@ -1,0 +1,12 @@
+{
+  "models_trained": 60,
+  "epochs_per_model": 20,
+  "finite_predictions": true,
+  "all_saved_metrics_recomputed": true,
+  "evaluation_ids_and_labels_match_V2": true,
+  "matched_initialization_verified": true,
+  "validation_only_transition_selection_verified": true,
+  "selection_precedes_test_results": true,
+  "source_and_original_artifact_hashes_match": true,
+  "unit_tests_passed": 9
+}

@@ -1,0 +1,13 @@
+experiment,method,rmse,source_path,comparability
+corrected static-v1,MF baseline,1.0220140337265988,results/static_v1_corrected/qiml_qprior_confirmation/summary.csv,reference only; corrected four-way split and static-prior protocol
+corrected static-v1,empirical prior,1.021235114719336,results/static_v1_corrected/qiml_qprior_confirmation/summary.csv,reference only; corrected four-way split and static-prior protocol
+corrected static-v1,exact QCBM prior,1.0211049603466156,results/static_v1_corrected/qiml_qprior_confirmation/summary.csv,reference only; corrected four-way split and static-prior protocol
+corrected static-v1,"8,000-shot QCBM prior",1.0206761535105588,results/static_v1_corrected/qiml_qprior_confirmation/summary.csv,reference only; corrected four-way split and static-prior protocol
+corrected static-v1,shuffled prior,1.021372134478136,results/static_v1_corrected/qiml_qprior_confirmation/summary.csv,reference only; corrected four-way split and static-prior protocol
+corrected static-v1,uniform prior,1.021354475035779,results/static_v1_corrected/qiml_qprior_confirmation/summary.csv,reference only; corrected four-way split and static-prior protocol
+corrected static-v1,random prior,1.021300461608334,results/static_v1_corrected/qiml_qprior_confirmation/summary.csv,reference only; corrected four-way split and static-prior protocol
+temporal-v2,MF baseline,1.0133166523036852,results/temporal_v2/stage4/paired_5seed/summary.csv,"reference only; temporal-v2 uses an 80/10/10 timestamp-block split, strict-history-eligible samples, and a separate residual regressor"
+temporal-v2,"classical temporal, genuine history",0.9991916034901502,results/temporal_v2/stage4/paired_5seed/summary.csv,"reference only; temporal-v2 uses an 80/10/10 timestamp-block split, strict-history-eligible samples, and a separate residual regressor"
+temporal-v2,"classical temporal, shuffled history",1.001440084360962,results/temporal_v2/stage4/paired_5seed/summary.csv,"reference only; temporal-v2 uses an 80/10/10 timestamp-block split, strict-history-eligible samples, and a separate residual regressor"
+temporal-v2,"quantum temporal, genuine history",1.0101347265231704,results/temporal_v2/stage4/paired_5seed/summary.csv,"reference only; temporal-v2 uses an 80/10/10 timestamp-block split, strict-history-eligible samples, and a separate residual regressor"
+temporal-v2,"quantum temporal, shuffled history",1.0105180685323467,results/temporal_v2/stage4/paired_5seed/summary.csv,"reference only; temporal-v2 uses an 80/10/10 timestamp-block split, strict-history-eligible samples, and a separate residual regressor"

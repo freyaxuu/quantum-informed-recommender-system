@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "improves_over_all_null_controls": true,
+    "improves_over_mf": false,
+    "improves_over_state_agnostic": true,
+    "improves_over_static": false,
+    "strongest_control_ci_above_zero": false,
+    "wins_at_least_8_of_10_seeds": false
+  },
+  "passed": false,
+  "strongest_control_advantage": 9.296183983309447e-06,
+  "strongest_control_ci95": [
+    -6.670385014022617e-06,
+    2.70257826995118e-05
+  ],
+  "strongest_control_winning_seeds": 5,
+  "strongest_null_control": "shuffled_history_prior"
+}

@@ -1,0 +1,31 @@
+{
+  "confirmation_used_for_selection": false,
+  "counts": {
+    "checkpoint_val": 9557,
+    "confirmation": 11160,
+    "selection_val": 9550,
+    "train": 69572
+  },
+  "counts_match": true,
+  "expected_counts": {
+    "checkpoint_val": 9557,
+    "confirmation": 11160,
+    "selection_val": 9550,
+    "train": 69572
+  },
+  "expected_fingerprints": {
+    "checkpoint_val": "ff99cfbfc4c6c3d3f638446f85537f8c6dcd488f24796a163499c39ecc6865bc",
+    "confirmation": "da90104041f053757adbb962eb6cd6e647443a318559b9636ceead45cfb54a3a",
+    "selection_val": "06abf58262aaba4beb11d26984eadf094aee6a0c7c7e09a523030011e4d86828",
+    "train": "63ea6b4c701c39ea794fcb7875875b0867f8511f87e606dd02e632d36be19a7f"
+  },
+  "fingerprints": {
+    "checkpoint_val": "ff99cfbfc4c6c3d3f638446f85537f8c6dcd488f24796a163499c39ecc6865bc",
+    "confirmation": "da90104041f053757adbb962eb6cd6e647443a318559b9636ceead45cfb54a3a",
+    "selection_val": "06abf58262aaba4beb11d26984eadf094aee6a0c7c7e09a523030011e4d86828",
+    "train": "63ea6b4c701c39ea794fcb7875875b0867f8511f87e606dd02e632d36be19a7f"
+  },
+  "fingerprints_match": true,
+  "protocol": "corrected static-v1 four-way per-user chronological split",
+  "sequential_history_policy": "strict timestamp prefix; after a timestamp block is evaluated, its observed events are available to later events, including across checkpoint/selection/confirmation boundaries"
+}

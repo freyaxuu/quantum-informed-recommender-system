@@ -1,0 +1,142 @@
+{
+  "metric": "mean validation RMSE across matched source seeds",
+  "original_E4": {
+    "alpha": 0.5,
+    "key": "a0.5_l0.1_t0.3",
+    "rmse": 0.9672793096316419,
+    "strength": 0.1,
+    "tau": 0.3,
+    "variant": "E4_empirical"
+  },
+  "original_selection_sha256": "0d69eb27b5c634b070265f33afd7339d3c1749e6f9cd74ce7b799482ec738661",
+  "selections": {
+    "E2": {
+      "family": "marginal",
+      "kind": "original",
+      "source_variant": "E2_no_prior"
+    },
+    "marginal_KL": {
+      "family": "marginal",
+      "kind": "original",
+      "source_variant": "E7_marginal"
+    },
+    "marginal_direct": {
+      "beta": 1.0,
+      "family": "marginal",
+      "key": "beta_1.0",
+      "kind": "direct",
+      "rmse": 0.9737485581103277,
+      "strength": 1.0,
+      "tau": 0.0
+    },
+    "permuted_KL": {
+      "family": "permuted",
+      "kind": "original",
+      "source_variant": "permuted"
+    },
+    "permuted_direct": {
+      "beta": 1.0,
+      "family": "permuted",
+      "key": "beta_1.0",
+      "kind": "direct",
+      "rmse": 0.9739684496318184,
+      "strength": 1.0,
+      "tau": 0.0
+    },
+    "random_KL": {
+      "family": "random",
+      "kind": "original",
+      "source_variant": "random"
+    },
+    "random_direct": {
+      "beta": 0.0,
+      "family": "random",
+      "key": "beta_0.0",
+      "kind": "direct",
+      "rmse": 0.9745122375235378,
+      "strength": 0.0,
+      "tau": 0.0
+    },
+    "real_KL": {
+      "family": "real",
+      "kind": "original",
+      "source_variant": "E4_empirical"
+    },
+    "real_direct": {
+      "beta": 1.0,
+      "family": "real",
+      "key": "beta_1.0",
+      "kind": "direct",
+      "rmse": 0.9725438248849201,
+      "strength": 1.0,
+      "tau": 0.0
+    },
+    "reference": {
+      "family": "marginal",
+      "kind": "reference"
+    },
+    "shuffled_KL_matched": {
+      "family": "shuffled",
+      "key": "a0.5_l0.1_t0.3",
+      "kind": "new_KL",
+      "strength": 0.1,
+      "tau": 0.3
+    },
+    "shuffled_KL_tuned": {
+      "family": "shuffled",
+      "key": "a0.5_l0.1_t0.3",
+      "kind": "new_KL",
+      "rmse": 0.9672188779892513,
+      "strength": 0.1,
+      "tau": 0.3
+    },
+    "shuffled_direct": {
+      "beta": 0.5,
+      "family": "shuffled",
+      "key": "beta_0.5",
+      "kind": "direct",
+      "rmse": 0.973752666261593,
+      "strength": 0.5,
+      "tau": 0.0
+    },
+    "static_KL_matched": {
+      "family": "static",
+      "key": "a0.5_l0.1_t0.3",
+      "kind": "new_KL",
+      "strength": 0.1,
+      "tau": 0.3
+    },
+    "static_KL_tuned": {
+      "family": "static",
+      "key": "a0.5_l0.1_t0.3",
+      "kind": "new_KL",
+      "rmse": 0.9673592965343187,
+      "strength": 0.1,
+      "tau": 0.3
+    },
+    "static_direct": {
+      "beta": 1.0,
+      "family": "static",
+      "key": "beta_1.0",
+      "kind": "direct",
+      "rmse": 0.9724522928653204,
+      "strength": 1.0,
+      "tau": 0.0
+    },
+    "uniform_KL": {
+      "family": "uniform",
+      "kind": "original",
+      "source_variant": "uniform"
+    },
+    "uniform_direct": {
+      "beta": 0.25,
+      "family": "uniform",
+      "key": "beta_0.25",
+      "kind": "direct",
+      "rmse": 0.9741389633126089,
+      "strength": 0.25,
+      "tau": 0.0
+    }
+  },
+  "test_evaluated_at_selection": false
+}

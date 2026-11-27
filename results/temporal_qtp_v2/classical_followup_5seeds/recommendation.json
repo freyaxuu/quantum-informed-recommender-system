@@ -1,0 +1,26 @@
+{
+  "classical_temporal_gate_pass": false,
+  "evidence_split": "test",
+  "findings": {
+    "real_KL": {
+      "beats_all_rating_controls_with_user_and_seed_intervals": false,
+      "clears_practical_gain_over_E2": false,
+      "gain_over_E2": 0.0001595623541494451,
+      "heldout_nll_beats_static_and_shuffle": true
+    },
+    "real_direct": {
+      "beats_all_rating_controls_with_user_and_seed_intervals": false,
+      "clears_practical_gain_over_E2": false,
+      "gain_over_E2": -0.002045317050732942,
+      "heldout_nll_beats_static_and_shuffle": true
+    }
+  },
+  "limits": [
+    "Previously inspected MovieLens test; single shared validation set.",
+    "Separate user/seed intervals, no joint or multiplicity-adjusted inference.",
+    "One order shuffle per training seed; static representation restricted to early prefix."
+  ],
+  "minimum_practical_rmse_gain": 0.001,
+  "quantum_training_performed": false,
+  "recommendation": "NO-GO for QCBM training"
+}

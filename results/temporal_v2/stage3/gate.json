@@ -1,0 +1,36 @@
+{
+  "convergence_checks_passed": true,
+  "exact_statevector_expectations": true,
+  "finite_shots": false,
+  "quantum_real_vs_shuffled": {
+    "ci95_high": 0.0009216353046106462,
+    "ci95_low": 0.0009216353046106462,
+    "mean": 0.0009216353046106462,
+    "n": 1,
+    "positive_seeds": 1,
+    "std": 0.0,
+    "values": [
+      0.0009216353046106462
+    ]
+  },
+  "quantum_vs_mf": {
+    "ci95_high": 0.0033802321706775107,
+    "ci95_low": 0.0033802321706775107,
+    "mean": 0.0033802321706775107,
+    "n": 1,
+    "positive_seeds": 1,
+    "std": 0.0,
+    "values": [
+      0.0033802321706775107
+    ]
+  },
+  "real_beats_shuffled": true,
+  "recommendation": "go to Stage 4",
+  "runtime_seconds_by_order": {
+    "real": 253.80124620813876,
+    "shuffled": 149.8016465837136
+  },
+  "seed": 0,
+  "stage": 3,
+  "status": "pass"
+}

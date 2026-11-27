@@ -1,0 +1,84 @@
+{
+  "baseline": {
+    "factors": 20,
+    "l2": 0.0001,
+    "learning_rate": 0.001,
+    "recorded_mean_test_rmse": 1.0024260494880488,
+    "recorded_mean_val_rmse": 0.9598833205638162,
+    "recorded_seeds": 5,
+    "selection_column": "mean_test_rmse",
+    "source": "/Users/apple/quantum machine learning/Q-prior/results/svd_baseline_grid/summary.csv"
+  },
+  "config": {
+    "baseline_summary": "/Users/apple/quantum machine learning/Q-prior/results/svd_baseline_grid/summary.csv",
+    "batch_size": 1024,
+    "data_dir": "/Users/apple/quantum machine learning/Q-prior/data/ml-100k",
+    "mf_epochs": 20,
+    "min_delta": 1e-06,
+    "models_dir": "/Users/apple/quantum machine learning/Q-prior/models/temporal_v2",
+    "out_dir": "/Users/apple/quantum machine learning/Q-prior/results/temporal_v2",
+    "patience": 5,
+    "pca_components": 8,
+    "quantum_device": "default.qubit",
+    "quantum_diff_method": "backprop",
+    "rho": 0.8,
+    "temporal_epochs": 20,
+    "temporal_lr": 0.01,
+    "temporal_weight_decay": 0.0,
+    "window": 10
+  },
+  "created_at": "2026-09-10 15:38:54",
+  "exact_quantum_expectations": true,
+  "feature_hashes": {
+    "1": {
+      "real": "af1db7e8ebecf85cd271d4d80c012c9d2609af9668fc6b2ead373e7cb3744be5",
+      "shuffled": "21e381b6a2af1d096b09afca60d21555289d90851abe0a7d5e268d859e3b12a8"
+    },
+    "2": {
+      "real": "f3c159ccbc0e845416fecf0b1c5d309a784fb5a418539a71adc7fa96f4267363",
+      "shuffled": "5f632e45d1a26208d8d7ed0426d9ffc406e4d19d63c306b3fad5e48e638fb4ab"
+    },
+    "3": {
+      "real": "3e644fac0f23570006f5a31506d6d4b2c468626d1abda1959e11d376f8573ecf",
+      "shuffled": "95ebac4f1aa79c5c65b15a4dc2796f3f5b71d5accab6131ff758cecab8b6bad0"
+    },
+    "4": {
+      "real": "849d79404ebff0591ad3cbdd775898eb0261452c0fc1f90b84379ffe76324f48",
+      "shuffled": "5e68ab6596ff01c4ba2881836f1f3b003eb7602d9afff54e477578a9c172bd87"
+    }
+  },
+  "finite_shots": false,
+  "model_kinds": [
+    "quantum"
+  ],
+  "runtime_seconds": 2324.5732437912375,
+  "seeds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "split_report": {
+    "chronological_boundary_violations": 0,
+    "cold_start_test_items": 47,
+    "cold_start_test_users": 0,
+    "cold_start_val_items": 40,
+    "cold_start_val_users": 0,
+    "n_interactions": 100000,
+    "n_items": 1682,
+    "n_test_known": 10239,
+    "n_test_raw": 10286,
+    "n_train_known": 79608,
+    "n_train_raw": 79608,
+    "n_users": 943,
+    "n_val_known": 10066,
+    "n_val_raw": 10106,
+    "removed_test_targets": 47,
+    "removed_val_targets": 40,
+    "sequential_evaluation": "earlier observed validation/test ratings may inform later targets",
+    "split_fingerprint": "0d00cf4bebf37800f3a3cd79377d4da045c2b5d864712f5251382953c674bd90",
+    "split_method": "per-user chronological approximately 80/10/10 at indivisible timestamp-block boundaries",
+    "strict_history_rule": "history timestamp < target timestamp; same-timestamp events excluded",
+    "tied_split_boundaries": 0
+  }
+}

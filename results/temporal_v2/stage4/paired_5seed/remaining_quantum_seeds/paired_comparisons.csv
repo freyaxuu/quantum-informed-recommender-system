@@ -1,0 +1,9 @@
+seed,comparison,rmse_improvement
+1,quantum_vs_mf,0.003586185158789945
+1,quantum_real_vs_shuffled,0.00014698070322816115
+2,quantum_vs_mf,0.004102918610688455
+2,quantum_real_vs_shuffled,0.0009017303693770184
+3,quantum_vs_mf,0.002471759669783191
+3,quantum_real_vs_shuffled,-9.81630781622389e-05
+4,quantum_vs_mf,0.002368533292635311
+4,quantum_real_vs_shuffled,4.452674682831059e-05

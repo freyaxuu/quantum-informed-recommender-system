@@ -1,0 +1,63 @@
+{
+  "backoff_grid": [
+    5,
+    10
+  ],
+  "batch_size": 1024,
+  "bootstrap_reps": 20000,
+  "bootstrap_seed": 731,
+  "cluster_seed": 42,
+  "compute_ranking": true,
+  "data_dir": "/Users/apple/quantum machine learning/Q-prior/data/ml-100k",
+  "epochs": 20,
+  "factors": 20,
+  "item_clusters": 8,
+  "l2": 0.0001,
+  "lambda_pairs": [
+    [
+      0.01,
+      0.05
+    ],
+    [
+      0.03,
+      0.1
+    ]
+  ],
+  "lr": 0.01,
+  "out_dir": "/Users/apple/quantum machine learning/Q-prior/results/temporal_prior_t1",
+  "pca_components": 8,
+  "representation_seed": 0,
+  "residual_bins": 8,
+  "rho": 0.8,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "selection_manifest": "/Users/apple/quantum machine learning/Q-prior/results/static_v1_corrected/svd_prior_search_common_reference/best_config/selected/selection_manifest.json",
+  "selection_seeds": [
+    0,
+    1,
+    2
+  ],
+  "shuffle_seed": 991,
+  "smoke": false,
+  "smoothing_grid": [
+    0.5,
+    1.0
+  ],
+  "soft_tau": 0.15,
+  "state_clusters": 8,
+  "static_prior_path": "/Users/apple/quantum machine learning/Q-prior/results/static_v1_corrected/svd_prior_search_common_reference/best_config/selected/priors/cond_user_itemtype.npz",
+  "static_summary_path": "/Users/apple/quantum machine learning/Q-prior/results/static_v1_corrected/qiml_qprior_confirmation/summary.csv",
+  "temporal_v2_summary_path": "/Users/apple/quantum machine learning/Q-prior/results/temporal_v2/stage4/paired_5seed/summary.csv",
+  "top_k": 10,
+  "window": 10
+}

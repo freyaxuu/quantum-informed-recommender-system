@@ -12,3 +12,22 @@ env/
 
 # Local datasets are intentionally not uploaded.
 data/
+Data/
+notebooks/kira/*.csv
+
+# Reproducible SBERT model/cache and per-seed binary checkpoints.
+models/sbert_cache/
+results/static_v1_sbert/embeddings.npz
+results/static_v1_sbert/checkpoints/
+results/static_v1_sbert/priors/
+
+# Local temporal checkpoints, preprocessing objects and per-interaction features.
+models/temporal_v2/
+results/**/artifacts/
+
+# Disposable pipeline checks; formal pilot/confirmation summaries stay visible.
+results/**/*smoke*/
+results/**/*quick*/
+results/state_transition_recommender_pilot/
+
+.pytest_cache/

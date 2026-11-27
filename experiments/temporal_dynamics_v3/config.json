@@ -1,0 +1,19 @@
+{
+  "seeds": [0, 1, 2, 3, 4],
+  "window": 10,
+  "embedding": 16,
+  "hidden": 16,
+  "latent": 16,
+  "epochs": 20,
+  "batch_size": 1024,
+  "learning_rate": 0.003,
+  "weight_decay": 0.0001,
+  "transition_weights": [0.0, 0.001, 0.01, 0.1, 1.0],
+  "variance_floor": 0.1,
+  "variance_weight": 0.1,
+  "permutation_replicates": 3,
+  "bootstrap_draws": 2000,
+  "subgroup_bootstrap_draws": 500,
+  "diagnostic_train_samples": 8192,
+  "practical_rmse_gain": 0.001
+}

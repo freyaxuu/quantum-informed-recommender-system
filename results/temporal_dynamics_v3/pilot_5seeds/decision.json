@@ -1,0 +1,46 @@
+{
+  "evidence_split": "test",
+  "findings": {
+    "dynamics": {
+      "credible_consistent_gain": false,
+      "gain": 0.0010034221767950325,
+      "positive_seeds": 4,
+      "practically_meaningful": true,
+      "seeds": 5,
+      "user_ci_high": 0.002006373453832283,
+      "user_ci_low": -4.5798500373439566e-05
+    },
+    "order": {
+      "credible_consistent_gain": false,
+      "gain": -0.0030935549106799742,
+      "positive_seeds": 0,
+      "practically_meaningful": false,
+      "seeds": 5,
+      "user_ci_high": 0.0003286147727117432,
+      "user_ci_low": -0.006164648019267244
+    },
+    "time": {
+      "credible_consistent_gain": false,
+      "gain": 0.00032662600661557126,
+      "positive_seeds": 4,
+      "practically_meaningful": false,
+      "seeds": 5,
+      "user_ci_high": 0.0015783313309848416,
+      "user_ci_low": -0.001023780937548502
+    }
+  },
+  "limits": [
+    "Shared validation for checkpoints and transition weight selection.",
+    "Previously inspected MovieLens test and five training seeds.",
+    "Separate user/seed intervals, no multiplicity adjustment or joint uncertainty.",
+    "M1 is unordered only within the common recent-history window; permutation perturbations are distribution shifts."
+  ],
+  "noncollapsed_selected_M4": true,
+  "outcomes": [
+    "D: no convincing practically meaningful temporal effect in this pilot"
+  ],
+  "practical_rmse_threshold": 0.001,
+  "propose_future_quantum_transition_study": false,
+  "quantum_training_performed": false,
+  "recommendation": "NO-GO for a quantum transition prior under the current rating-prediction task."
+}

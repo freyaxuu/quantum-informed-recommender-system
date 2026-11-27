@@ -1,0 +1,22 @@
+{
+  "real_temporal_prior": {
+    "contexts": 64,
+    "empty_context_pct": 0.0,
+    "low_count_context_pct": 0.0,
+    "max_row_normalization_error": 1.1102230246251565e-16,
+    "max_support": 5650,
+    "mean_prior_entropy": 2.0296939750229175,
+    "median_support": 692.5,
+    "min_support": 52
+  },
+  "shuffled_history_prior": {
+    "contexts": 64,
+    "empty_context_pct": 0.0,
+    "low_count_context_pct": 0.0,
+    "max_row_normalization_error": 1.1102230246251565e-16,
+    "max_support": 5900,
+    "mean_prior_entropy": 2.0364458303483923,
+    "median_support": 839.5,
+    "min_support": 8
+  }
+}

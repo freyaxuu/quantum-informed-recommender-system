@@ -4,8 +4,13 @@ import torch.nn as nn
 import pennylane as qml
 import matplotlib.pyplot as plt
 import argparse
+import json
 import os
 import time
+
+import pandas as pd
+
+from qiml_prior_experiments import static_protocol_split
 
 # --------------------------------------------------
 # 0. Arguments
@@ -13,7 +18,7 @@ import time
 parser = argparse.ArgumentParser(
     description="Train Q-Prior on recommender rating distribution"
 )
-parser.add_argument("--data_path", type=str, default="../data/ml-100k/u.data")
+parser.add_argument("--data_path", type=str, default="data/ml-100k/u.data")
 parser.add_argument("--n_qubits", type=int, default=3)
 parser.add_argument("--epochs", type=int, default=500)
 parser.add_argument("--lr", type=float, default=0.01)
@@ -34,16 +39,18 @@ assert num_states >= num_ratings, "Need at least 3 qubits for 5 rating bins."
 # --------------------------------------------------
 # u.data format:
 # user_id | item_id | rating | timestamp
-data = np.loadtxt(args.data_path, delimiter="\t", dtype=np.int64)
+data = pd.read_csv(
+    args.data_path,
+    sep="\t",
+    names=["user_id", "item_id", "rating", "timestamp"],
+)
+protocol = static_protocol_split(data)
+ratings = protocol.train["rating"].to_numpy(dtype=np.int64)
 
-users = data[:, 0]
-items = data[:, 1]
-ratings = data[:, 2]
-
-print(f"Loaded {len(ratings)} ratings")
-print(f"Users: {users.min()} to {users.max()}")
-print(f"Items: {items.min()} to {items.max()}")
-print(f"Rating values: {np.unique(ratings)}")
+print(f"Loaded {len(data)} ratings; fitting the prior from {len(ratings)} train-only ratings")
+print(f"Users: {data['user_id'].min()} to {data['user_id'].max()}")
+print(f"Items: {data['item_id'].min()} to {data['item_id'].max()}")
+print(f"Training rating values: {np.unique(ratings)}")
 
 # Empirical distribution over ratings 1,2,3,4,5
 counts = np.array([(ratings == r).sum() for r in range(1, 6)], dtype=np.float32)
@@ -112,10 +119,13 @@ target_probs = target_probs.to(device)
 optimizer = torch.optim.Adam(model.parameters(), lr=args.lr, betas=(0.9, 0.99))
 
 loss_history = []
+best_epoch = -1
+best_loss = float("inf")
+best_state = None
 
 start = time.time()
 
-for epoch in range(args.epochs):
+for epoch in range(1, args.epochs + 1):
     optimizer.zero_grad()
 
     pred_probs = model()
@@ -124,14 +134,24 @@ for epoch in range(args.epochs):
     loss.backward()
     optimizer.step()
 
-    loss_history.append(loss.item())
+    with torch.no_grad():
+        post_loss = qprior_loss(model(), target_probs)
+    post_loss_value = float(post_loss.detach())
+    loss_history.append(post_loss_value)
+    if post_loss_value < best_loss:
+        best_epoch = epoch
+        best_loss = post_loss_value
+        best_state = {name: value.detach().clone() for name, value in model.state_dict().items()}
 
-    if epoch % 50 == 0:
-        print(f"Epoch {epoch}: loss = {loss.item():.8f}")
+    if epoch == 1 or epoch % 50 == 0:
+        print(f"Epoch {epoch}: post-update loss = {post_loss_value:.8f}")
 
 elapsed = time.time() - start
 print(f"Training completed in {elapsed:.2f} seconds")
 
+if best_state is None:
+    raise RuntimeError("Training produced no checkpoint; epochs must be at least 1.")
+model.load_state_dict(best_state)
 learned_prior = model().detach().cpu().numpy()
 
 print("\nLearned Q-Prior distribution:")
@@ -143,6 +163,23 @@ for r, p in zip(range(1, 6), learned_prior):
 # --------------------------------------------------
 np.save(os.path.join(args.out_dir, "rating_qprior.npy"), learned_prior)
 torch.save(model.state_dict(), os.path.join(args.out_dir, "rating_qprior_model.pt"))
+with open(os.path.join(args.out_dir, "rating_qprior_report.json"), "w", encoding="utf-8") as handle:
+    json.dump(
+        {
+            "target_policy": "train-only 70% partition from corrected four-way chronological split",
+            "n_source_rows": len(data),
+            "n_target_train_rows": len(ratings),
+            "checkpoint_policy": "lowest post-update L2 fitting loss",
+            "best_epoch": best_epoch,
+            "best_loss": best_loss,
+            "history": [
+                {"epoch": epoch, "loss": value, "selected": epoch == best_epoch}
+                for epoch, value in enumerate(loss_history, start=1)
+            ],
+        },
+        handle,
+        indent=2,
+    )
 
 # --------------------------------------------------
 # 6. Plot preliminary result

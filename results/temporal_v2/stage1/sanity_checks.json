@@ -1,0 +1,83 @@
+{
+  "baseline": {
+    "factors": 20,
+    "l2": 0.0001,
+    "learning_rate": 0.001,
+    "recorded_mean_test_rmse": 1.0024260494880488,
+    "recorded_mean_val_rmse": 0.9598833205638162,
+    "recorded_seeds": 5,
+    "selection_column": "mean_test_rmse",
+    "source": "/Users/apple/quantum machine learning/Q-prior/results/svd_baseline_grid/summary.csv"
+  },
+  "checks": {
+    "all_train_users_indexed": true,
+    "chronological_split": true,
+    "history_window_respected": true,
+    "pca_dimension": true,
+    "rating_scale_valid": true,
+    "ratings_finite": true,
+    "raw_feature_dimension": true,
+    "shuffle_changes_histories": true,
+    "strict_real_histories": true,
+    "strict_shuffled_histories": true,
+    "target_not_in_history": true,
+    "unique_interaction_ids": true
+  },
+  "history_audit": {
+    "max_history_used": 10,
+    "self_history_inclusions": 0,
+    "shuffled_histories_changed": 96434,
+    "shuffled_strict_timestamp_violations": 0,
+    "strict_timestamp_violations": 0,
+    "targets_without_strict_prior_history": {
+      "test": 0,
+      "train": 2135,
+      "val": 0
+    },
+    "unknown_targets": {
+      "test": 47,
+      "train": 0,
+      "val": 40
+    },
+    "usable_samples": {
+      "test": 10239,
+      "train": 77473,
+      "val": 10066
+    },
+    "window": 10
+  },
+  "method": {
+    "pca_dimension": 8,
+    "raw_dimension": 41,
+    "raw_features": "[20-d drift, 20-d target item factor, log1p(delta days)]",
+    "rho": 0.8,
+    "shuffled_control": "deterministic within-user causal-prefix permutation; no future events",
+    "window": 10
+  },
+  "recommendation": "go",
+  "split_report": {
+    "chronological_boundary_violations": 0,
+    "cold_start_test_items": 47,
+    "cold_start_test_users": 0,
+    "cold_start_val_items": 40,
+    "cold_start_val_users": 0,
+    "n_interactions": 100000,
+    "n_items": 1682,
+    "n_test_known": 10239,
+    "n_test_raw": 10286,
+    "n_train_known": 79608,
+    "n_train_raw": 79608,
+    "n_users": 943,
+    "n_val_known": 10066,
+    "n_val_raw": 10106,
+    "removed_test_targets": 47,
+    "removed_val_targets": 40,
+    "sequential_evaluation": "earlier observed validation/test ratings may inform later targets",
+    "split_fingerprint": "0d00cf4bebf37800f3a3cd79377d4da045c2b5d864712f5251382953c674bd90",
+    "split_method": "per-user chronological approximately 80/10/10 at indivisible timestamp-block boundaries",
+    "strict_history_rule": "history timestamp < target timestamp; same-timestamp events excluded",
+    "tied_split_boundaries": 0
+  },
+  "stage": 1,
+  "status": "pass"
+}

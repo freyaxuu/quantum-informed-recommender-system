@@ -1,0 +1,105 @@
+{
+  "caveat": "Single validation set selects epochs and hyperparameters; exploratory, not nested confirmation.",
+  "selected_allowing_zero": {
+    "E2_no_prior": {
+      "alpha": 0.0,
+      "key": "none",
+      "rmse": 0.9674318902744954,
+      "strength": 0.0,
+      "tau": 1.0,
+      "variant": "E2_no_prior"
+    },
+    "E4_empirical": {
+      "alpha": 0.5,
+      "key": "a0.5_l0.1_t0.3",
+      "rmse": 0.9672793096316419,
+      "strength": 0.1,
+      "tau": 0.3,
+      "variant": "E4_empirical"
+    },
+    "E7_marginal": {
+      "alpha": 0.5,
+      "key": "a0.5_l0.01_t0.3",
+      "rmse": 0.9674305793961493,
+      "strength": 0.01,
+      "tau": 0.3,
+      "variant": "E7_marginal"
+    },
+    "permuted": {
+      "alpha": 0.5,
+      "key": "a0.5_l0.01_t0.3",
+      "rmse": 0.9674309410039765,
+      "strength": 0.01,
+      "tau": 0.3,
+      "variant": "permuted"
+    },
+    "random": {
+      "alpha": 0.0,
+      "key": "none",
+      "rmse": 0.9674318902744954,
+      "strength": 0.0,
+      "tau": 1.0,
+      "variant": "random"
+    },
+    "uniform": {
+      "alpha": 0.0,
+      "key": "none",
+      "rmse": 0.9674318902744954,
+      "strength": 0.0,
+      "tau": 1.0,
+      "variant": "uniform"
+    }
+  },
+  "selected_positive_prior": {
+    "E2_no_prior": {
+      "alpha": 0.0,
+      "key": "none",
+      "rmse": 0.9674318902744954,
+      "strength": 0.0,
+      "tau": 1.0,
+      "variant": "E2_no_prior"
+    },
+    "E4_empirical": {
+      "alpha": 0.5,
+      "key": "a0.5_l0.1_t0.3",
+      "rmse": 0.9672793096316419,
+      "strength": 0.1,
+      "tau": 0.3,
+      "variant": "E4_empirical"
+    },
+    "E7_marginal": {
+      "alpha": 0.5,
+      "key": "a0.5_l0.01_t0.3",
+      "rmse": 0.9674305793961493,
+      "strength": 0.01,
+      "tau": 0.3,
+      "variant": "E7_marginal"
+    },
+    "permuted": {
+      "alpha": 0.5,
+      "key": "a0.5_l0.01_t0.3",
+      "rmse": 0.9674309410039765,
+      "strength": 0.01,
+      "tau": 0.3,
+      "variant": "permuted"
+    },
+    "random": {
+      "alpha": 0.5,
+      "key": "a0.5_l0.001_t0.3",
+      "rmse": 0.9674322160823923,
+      "strength": 0.001,
+      "tau": 0.3,
+      "variant": "random"
+    },
+    "uniform": {
+      "alpha": 0.5,
+      "key": "a0.5_l0.001_t0.3",
+      "rmse": 0.9674318917005549,
+      "strength": 0.001,
+      "tau": 0.3,
+      "variant": "uniform"
+    }
+  },
+  "selection_metric": "mean validation RMSE across matched seeds",
+  "test_evaluated_at_selection": false
+}

@@ -1,0 +1,66 @@
+{
+  "artifact_paths": {
+    "event_features": "/Users/apple/quantum machine learning/Q-prior/results/temporal_prior_t1/artifacts/event_level_temporal_features.npz",
+    "prior_tensors": "/Users/apple/quantum machine learning/Q-prior/results/temporal_prior_t1/artifacts/prior_tensors.npz",
+    "real_kmeans": "/Users/apple/quantum machine learning/Q-prior/results/temporal_prior_t1/artifacts/real_history_kmeans.joblib",
+    "real_pca": "/Users/apple/quantum machine learning/Q-prior/results/temporal_prior_t1/artifacts/real_history_pca.joblib",
+    "reference_mf": "/Users/apple/quantum machine learning/Q-prior/results/temporal_prior_t1/artifacts/mf_reference_seed_0.npz",
+    "shuffled_kmeans": "/Users/apple/quantum machine learning/Q-prior/results/temporal_prior_t1/artifacts/shuffled_history_kmeans.joblib",
+    "shuffled_pca": "/Users/apple/quantum machine learning/Q-prior/results/temporal_prior_t1/artifacts/shuffled_history_pca.joblib"
+  },
+  "confirmation_metrics_accessed": false,
+  "created_at": "2026-10-09 12:15:38",
+  "fixed_state_configuration": {
+    "item_clusters": 8,
+    "pca_components": 8,
+    "residual_bins": 8,
+    "rho": 0.8,
+    "state_clusters": 8,
+    "window": 10
+  },
+  "protocol": "T1 classical temporal-prior discovery",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "selected": {
+    "backoff_threshold": 5,
+    "lambda_kl": 0.01,
+    "lambda_mmd": 0.05,
+    "mean_best_epoch": 3.0,
+    "mean_rmse_gain_vs_mf": -0.0002543933534687737,
+    "mean_selection_mae": 0.7765285320313806,
+    "mean_selection_rmse": 0.9857517236761999,
+    "method": "real_temporal_prior",
+    "phase": "hyperparameter_search",
+    "seeds": 3,
+    "smoothing_alpha": 0.5,
+    "soft_tau": 0.15,
+    "std_selection_rmse": 0.002681250471287002
+  },
+  "selection_policy": "checkpoint_val selects epoch; selection_val selects all T1 hyperparameters",
+  "selection_screen": {
+    "real_beats_shuffled_history": false,
+    "real_beats_state_agnostic": true,
+    "state_grid_expanded": false
+  },
+  "selection_seeds": [
+    0,
+    1,
+    2
+  ],
+  "split_fingerprints": {
+    "checkpoint_val": "ff99cfbfc4c6c3d3f638446f85537f8c6dcd488f24796a163499c39ecc6865bc",
+    "confirmation": "da90104041f053757adbb962eb6cd6e647443a318559b9636ceead45cfb54a3a",
+    "selection_val": "06abf58262aaba4beb11d26984eadf094aee6a0c7c7e09a523030011e4d86828",
+    "train": "63ea6b4c701c39ea794fcb7875875b0867f8511f87e606dd02e632d36be19a7f"
+  }
+}

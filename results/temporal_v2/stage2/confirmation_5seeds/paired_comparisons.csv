@@ -1,0 +1,11 @@
+seed,comparison,rmse_improvement
+0,classical_vs_mf,0.014781094118276106
+0,classical_real_vs_shuffled,0.003368837646743561
+1,classical_vs_mf,0.011036440284659887
+1,classical_real_vs_shuffled,-0.00033487943525245534
+2,classical_vs_mf,0.015845869123095158
+2,classical_real_vs_shuffled,0.002398636513661012
+3,classical_vs_mf,0.014770223951060313
+3,classical_real_vs_shuffled,0.002201885528447356
+4,classical_vs_mf,0.01419161659058421
+4,classical_real_vs_shuffled,0.003607924100459181

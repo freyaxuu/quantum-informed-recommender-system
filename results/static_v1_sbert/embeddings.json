@@ -1,0 +1,11 @@
+{
+  "synopsis_csv": "/Users/apple/quantum machine learning/Q-prior/data/movies_with_synopsis_complete.csv",
+  "synopsis_sha256": "5686ba2d99daf71d56cd5a8e13749005306c47d83456796d8448525f4ebb65b2",
+  "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "sentence_transformers_version": "6.1.0",
+  "n_movies": 1682,
+  "embedding_dim": 384,
+  "embedding_sha256": "77b4e796f3611f5eb4b4a5f86ce14c8b47912d3b76c60d64642a7af33dba8807",
+  "normalize_embeddings": true,
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+}

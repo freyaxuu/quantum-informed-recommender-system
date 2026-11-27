@@ -1,0 +1,15 @@
+{
+  "checkpoint_rule": "restore each candidate's minimum validation RMSE epoch",
+  "selected_allowing_zero": {
+    "checkpoint_val_rmse": 0.9549233947891104,
+    "name": "M4_l1p0",
+    "weight": 1.0
+  },
+  "selected_positive_M4": {
+    "checkpoint_val_rmse": 0.9549233947891104,
+    "name": "M4_l1p0",
+    "weight": 1.0
+  },
+  "selection_metric": "mean validation RMSE across matched seeds",
+  "test_evaluated_at_selection": false
+}

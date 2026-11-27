@@ -1,0 +1,4 @@
+model,model_kind,temporal_order,seeds,parameter_count,parameter_count_std,val_rmse,val_rmse_std,test_rmse,test_rmse_std,test_mae,test_mae_std,improvement_vs_mf,improvement_vs_mf_std,improvement_vs_own_shuffled,improvement_vs_own_shuffled_std,runtime_seconds,runtime_seconds_std
+MF,mf,none,1,0.0,0.0,0.9599404283916937,0.0,1.0090688374285663,0.0,0.8028394170240075,0.0,0.0,0.0,,0.0,1.0374431246891618,0.0
+MF + Classical Temporal,classical,real,1,81.0,0.0,0.9498699590768678,0.0,0.9942877433102902,0.0,0.7909132818447573,0.0,0.014781094118276106,0.0,0.003368837646743561,0.0,0.20782841555774212,0.0
+MF + Classical Temporal,classical,shuffled,1,81.0,0.0,0.9522790319423939,0.0,0.9976565809570338,0.0,0.7936029220408313,0.0,0.011412256471532545,0.0,0.0,0.0,0.17492925003170967,0.0

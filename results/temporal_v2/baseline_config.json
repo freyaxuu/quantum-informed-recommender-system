@@ -1,0 +1,10 @@
+{
+  "factors": 20,
+  "l2": 0.0001,
+  "learning_rate": 0.001,
+  "recorded_mean_test_rmse": 1.0024260494880488,
+  "recorded_mean_val_rmse": 0.9598833205638162,
+  "recorded_seeds": 5,
+  "selection_column": "mean_test_rmse",
+  "source": "/Users/apple/quantum machine learning/Q-prior/results/svd_baseline_grid/summary.csv"
+}

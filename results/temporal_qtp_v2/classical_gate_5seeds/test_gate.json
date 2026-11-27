@@ -1,0 +1,70 @@
+{
+  "classical_screen_pass": false,
+  "comparisons": [
+    {
+      "candidate": "E4_empirical",
+      "comparator": "E2_no_prior",
+      "mean_paired_squared_error_gain": 0.00032064830884337425,
+      "n_seeds": 5,
+      "positive_seeds": 5,
+      "rmse_gain": 0.00015954971604514867,
+      "seed_ci_high": 0.00025031567201949656,
+      "seed_ci_low": 6.878376007080078e-05,
+      "user_ci_high": 0.000509879889441811,
+      "user_ci_low": -0.00014015485369436753
+    },
+    {
+      "candidate": "E4_empirical",
+      "comparator": "E7_marginal",
+      "mean_paired_squared_error_gain": 0.0002981010766234249,
+      "n_seeds": 5,
+      "positive_seeds": 5,
+      "rmse_gain": 0.00014832019223831594,
+      "seed_ci_high": 0.00022995471954345703,
+      "seed_ci_low": 6.668567948509008e-05,
+      "user_ci_high": 0.00047449431549962615,
+      "user_ci_low": -0.00012978975939900548
+    },
+    {
+      "candidate": "E4_empirical",
+      "comparator": "permuted",
+      "mean_paired_squared_error_gain": 0.00029920387896709144,
+      "n_seeds": 5,
+      "positive_seeds": 5,
+      "rmse_gain": 0.00014889240264892578,
+      "seed_ci_high": 0.0002321958600077778,
+      "seed_ci_low": 6.644726090598851e-05,
+      "user_ci_high": 0.00047298448921401893,
+      "user_ci_low": -0.0001284504777880069
+    },
+    {
+      "candidate": "E4_empirical",
+      "comparator": "uniform",
+      "mean_paired_squared_error_gain": 0.0003206471155863255,
+      "n_seeds": 5,
+      "positive_seeds": 5,
+      "rmse_gain": 0.00015954971604514867,
+      "seed_ci_high": 0.00025031567201949656,
+      "seed_ci_low": 6.878376007080078e-05,
+      "user_ci_high": 0.0005098749646362487,
+      "user_ci_low": -0.00014015320176924973
+    },
+    {
+      "candidate": "E4_empirical",
+      "comparator": "random",
+      "mean_paired_squared_error_gain": 0.00032684780308045447,
+      "n_seeds": 5,
+      "positive_seeds": 5,
+      "rmse_gain": 0.00016260147094726562,
+      "seed_ci_high": 0.00025887490483000875,
+      "seed_ci_low": 6.632805161643773e-05,
+      "user_ci_high": 0.0005103513205652007,
+      "user_ci_low": -0.00013556944352865918
+    }
+  ],
+  "interval_scope": "Separate user and training-seed intervals; no joint or multiplicity-adjusted claim.",
+  "qcbm_training_ready": false,
+  "reason": "E4 has not cleared the paired E2 and all-null classical screen.",
+  "state_non_degenerate": true,
+  "temporal_chronology_confirmed": false
+}
